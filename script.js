@@ -18,17 +18,11 @@ nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () =>
   document.body.style.overflow = '';
 }));
 
-if (!reduceMotion && window.matchMedia('(pointer:fine)').matches) {
-  const glow = document.querySelector('.cursor-glow');
-  window.addEventListener('pointermove', (event) => {
-    glow.style.transform = `translate(${event.clientX}px, ${event.clientY}px) translate(-50%, -50%)`;
-  }, { passive: true });
-}
-
 if (!reduceMotion && window.gsap) {
   gsap.registerPlugin(ScrollTrigger);
   const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
   tl.from('.site-header', { y: -24, opacity: 0, duration: .7 })
+    .from('.hero-portrait', { y: 30, opacity: 0, duration: .9 }, '-=.5')
     .from('.hero .eyebrow', { y: 18, opacity: 0, duration: .55 }, '-=.32')
     .from('.hero-title .line', { yPercent: 115, duration: .9, stagger: .1 }, '-=.2')
     .from('.hero-role', { y: 12, opacity: 0, duration: .5 }, '-=.45')
