@@ -39,9 +39,12 @@
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="availability" href="mailto:karthirajakl.98@gmail.com"
-        ><i></i> Open to opportunities</a
-      >
+      <div class="header-actions">
+        <a class="resume-button" href="Karthi-Raja-Resume.pdf" download>Resume <b>↓</b></a>
+        <a class="availability" href="mailto:karthirajakl.98@gmail.com"
+          ><i></i> Open to opportunities</a
+        >
+      </div>
     </header>
 
     <main id="top">
@@ -50,9 +53,10 @@
           class="hero-visual"
           aria-label="Sample architectural image for the portfolio hero"
         >
-          <img src="" alt="Karthi Raja - Full Stack Developer" />
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=90" alt="Modern workspace with large windows" />
           <figcaption>BUILDING DIGITAL EXPERIENCES / 2026</figcaption>
         </figure>
+        <canvas id="three-canvas" aria-hidden="true"></canvas>
         <p class="eyebrow reveal">
           Full-stack developer <span>•</span> Coimbatore, India
         </p>
@@ -62,19 +66,21 @@
           aria-label="Karthi Raja builds systems that feel effortless"
         >
           <span class="line"><em>Karthi</em> Raja</span>
-          <span class="line">Fu l l Stack</span>
+          <span class="line">Full Stack</span>
           <span class="line outline">Developer</span>
         </h1>
+        <p class="hero-role mono">Currently building <span id="typed-role">responsive web products</span><i></i></p>
         <div class="hero-bottom reveal">
           <p>
             I build clear, fast digital products - from polished interfaces to
             the APIs, databases, and tools behind them.
           </p>
+          <a class="hero-resume" href="Karthi-Raja-Resume.pdf" download>Download résumé <b>↓</b></a>
           <a class="round-link" href="#work" aria-label="Explore selected work"
             ><span>Scroll to<br />explore</span><b>↓</b></a
           >
         </div>
-        <div class="hero-index mono">01 / 06</div>
+        <div class="hero-index mono">01 / 08</div>
       </section>
 
       <section id="work" class="work-intro section-shell">
@@ -82,6 +88,31 @@
         <div class="statement reveal">
           <p>I enjoy the point where</p>
           <p><em>sharp design</em> meets reliable engineering.</p>
+        </div>
+      </section>
+
+      <section class="project project-rapid" aria-labelledby="rapid-title">
+        <div class="project-image image-rapid">
+          <div class="site-preview rapid-preview">
+            <div class="preview-bar" aria-hidden="true"><span></span><span></span><span></span><b>rapid.sg</b><i>↗</i></div>
+            <iframe src="https://rapid.sg/" title="Live preview of Rapid Effect" loading="lazy"></iframe>
+          </div>
+          <a class="preview-open" href="https://rapid.sg/" target="_blank" rel="noopener">Open live site ↗</a>
+          <span class="image-number">01</span>
+        </div>
+        <div class="project-content section-shell">
+          <div class="project-meta reveal"><span>01 / Client modernization</span><span>Production maintenance</span></div>
+          <h2 id="rapid-title" class="project-title reveal">Rapid<br /><em>Effect.</em></h2>
+          <div class="project-info reveal">
+            <p>A production industrial automation and IT site kept stable, modern, and fast through hands-on frontend and backend maintenance.</p>
+            <div class="tag-list"><span>Next.js</span><span>React</span><span>SSR</span><span>Google CAPTCHA</span></div>
+            <div class="project-detail-grid">
+              <div><span>Scope</span><strong>Frontend &amp; backend issue resolution</strong></div>
+              <div><span>Performance</span><strong>Lazy loading and SSR optimization</strong></div>
+              <div><span>Outcome</span><strong>More stable production experience</strong></div>
+            </div>
+            <a class="text-link" href="https://rapid.sg/" target="_blank" rel="noopener">View live site <b>↗</b></a>
+          </div>
         </div>
       </section>
 
@@ -100,11 +131,11 @@
             ></iframe>
           </div>
           <a class="preview-open" href="https://www.yellowcourse.com/" target="_blank" rel="noopener">Open live site ↗</a>
-          <span class="image-number">01</span>
+          <span class="image-number">02</span>
         </div>
         <div class="project-content section-shell">
           <div class="project-meta reveal">
-            <span>01 / Search platform</span><span>Product engineering</span>
+            <span>02 / Search platform</span><span>Product engineering</span>
           </div>
           <h2 id="yellow-title" class="project-title reveal">
             Yellow<br /><em>Course.</em>
@@ -117,6 +148,11 @@
             </p>
             <div class="tag-list">
               <span>PostgreSQL</span><span>Prisma</span><span>Tailwind</span>
+            </div>
+            <div class="project-detail-grid">
+              <div><span>Focus</span><strong>Course discovery</strong></div>
+              <div><span>Engineering</span><strong>Relational data model</strong></div>
+              <div><span>Contribution</span><strong>Courses, categories &amp; instructors</strong></div>
             </div>
             <a
               class="text-link"
@@ -132,7 +168,7 @@
       <section class="project project-finance" aria-labelledby="finance-title">
         <div class="project-content section-shell">
           <div class="project-meta reveal">
-            <span>02 / Financial toolkit</span><span>Interactive UX</span>
+            <span>04 / Financial toolkit</span><span>Interactive UX</span>
           </div>
           <h2 id="finance-title" class="project-title reveal">
             Finance<br /><em>DIY Tools.</em>
@@ -144,6 +180,11 @@
             </p>
             <div class="tag-list">
               <span>Next.js</span><span>React</span><span>Postgres</span>
+            </div>
+            <div class="project-detail-grid">
+              <div><span>Built</span><strong>SIP, SWP, CAGR &amp; retirement tools</strong></div>
+              <div><span>Experience</span><strong>Real-time financial projections</strong></div>
+              <div><span>Integration</span><strong>Custom CMS components</strong></div>
             </div>
             <a
               class="text-link"
@@ -160,7 +201,7 @@
             ><span class="chart-dot d2"></span><span class="chart-dot d3"></span
             ><strong>+18.6%</strong><small>YOUR COMPOUND GROWTH</small>
           </div>
-          <span class="image-number">02</span>
+          <span class="image-number">04</span>
         </div>
       </section>
 
@@ -194,12 +235,33 @@
               <span>Craft.js</span><span>Node.js</span><span>AWS S3</span
               ><span>Docker</span>
             </div>
+            <div class="project-detail-grid">
+              <div><span>Built</span><strong>Drag-and-drop page builder</strong></div>
+              <div><span>Enabled</span><strong>Editor-managed SEO tools</strong></div>
+              <div><span>Outcome</span><strong>Less developer dependency</strong></div>
+            </div>
           </div>
         </div>
       </section>
 
+      <section class="experience-section section-shell" aria-labelledby="experience-title">
+        <p class="eyebrow reveal"><span>05</span> Experience snapshot</p>
+        <div class="experience-heading reveal">
+          <h2 id="experience-title">Engineering products<br />that are <em>ready to ship.</em></h2>
+          <p>Two years of hands-on full-stack work, from new features and resilient APIs to performance-focused production maintenance.</p>
+        </div>
+        <div class="experience-grid">
+          <article class="experience-role reveal">
+            <div class="role-top"><span>Oct 2023 - Jun 2026</span><span>Coimbatore, IN</span></div>
+            <h3>Software Engineer<br /><em>Aazham Tech Labs</em></h3>
+            <ul><li>Built responsive applications with Next.js, React, Tailwind, PostgreSQL, and Prisma.</li><li>Developed REST APIs and full-stack integrations with Node.js, Express, and MongoDB.</li><li>Created a no-code CMS page builder and improved page efficiency by 1.2x.</li><li>Implemented practical SEO foundations for CMS-driven experiences.</li></ul>
+          </article>
+          <div class="career-note reveal"><span class="mono">WORKING STYLE</span><p>Detail-oriented enough for the polish, practical enough for the delivery.</p><div><b>2+</b><span>years building<br />for the web</span></div></div>
+        </div>
+      </section>
+
       <section class="clients-section section-shell">
-        <p class="eyebrow reveal"><span>04</span> Production, maintained</p>
+        <p class="eyebrow reveal"><span>06</span> Production, maintained</p>
         <div class="clients-head reveal">
           <h2>Quietly making<br />the <em>important</em> things work.</h2>
           <p>
@@ -225,7 +287,7 @@
         class="stack-section section-shell"
         aria-labelledby="stack-title"
       >
-        <p class="eyebrow reveal"><span>05</span> Technical range</p>
+        <p class="eyebrow reveal"><span>07</span> Technical range</p>
         <div class="stack-heading reveal">
           <h2 id="stack-title">
             The right tools,<br /><em>used deliberately.</em>
@@ -284,7 +346,7 @@
           <div class="about-image-shade"></div>
         </div>
         <div class="about-content section-shell">
-          <p class="eyebrow reveal"><span>06</span> About the practice</p>
+          <p class="eyebrow reveal"><span>08</span> About the practice</p>
           <h2 class="reveal">
             Built around curiosity, <em>grounded</em> in craft.
           </h2>
@@ -339,5 +401,6 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
     <script src="script.js"></script>
+    <script type="module" src="three-scene.js"></script>
   </body>
 </html>
