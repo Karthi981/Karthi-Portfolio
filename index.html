@@ -5,503 +5,78 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Karthi Raja - Full Stack Developer building high-performing digital products."
+      content="Karthi Raja K L is a full stack developer in Coimbatore building web apps with Next.js, React, Node.js, PostgreSQL and MongoDB."
     />
-    <meta name="theme-color" content="#f7f7f3" />
-    <title>Karthi Raja - Full Stack Developer</title>
+    <meta name="theme-color" content="#f6f8fc" />
+    <title>Karthi Raja K L | Full Stack Developer</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="noise" aria-hidden="true"></div>
-    <div class="preloader" aria-hidden="true"><span>KR</span><i></i></div>
-
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="Karthi Raja home"
-        >K<span>R</span></a
+      <a class="brand" href="#top" aria-label="Karthi Raja, home"
+        >KR<span>.</span></a
       >
       <button
         class="menu-toggle"
         type="button"
         aria-expanded="false"
         aria-controls="main-nav"
+        aria-label="Menu"
       >
         <span></span><span></span>
       </button>
-      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
-        <a href="#work">Projects</a>
+      <nav id="main-nav" class="main-nav" aria-label="Main">
         <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
+        <a class="btn btn-small nav-cta" href="Karthi-Raja-Resume.pdf" download
+          >Resume</a
+        >
       </nav>
-      <div class="header-actions">
-        <a class="resume-button" href="Karthi-Raja-Resume.pdf" download
-          >Resume <b>↓</b></a
-        >
-        <a class="availability" href="mailto:karthirajakl.98@gmail.com"
-          ><i></i> Open to opportunities</a
-        >
-      </div>
     </header>
 
     <main id="top">
-      <section class="hero section-shell" aria-labelledby="hero-title">
-        <figure class="hero-portrait">
-          <div class="portrait-frame">
-            <img
-              src="profile.jpg"
-              alt="Portrait of Karthi Raja"
-              onerror="this.remove()"
-            />
-            <span class="portrait-initials" aria-hidden="true">KR</span>
-          </div>
-          <figcaption>
-            <span class="mono">Karthi Raja K L</span>
-            <span class="mono">Full Stack Developer · Coimbatore</span>
-          </figcaption>
-        </figure>
-        <p class="eyebrow reveal">
-          Full-stack developer <span>•</span> Coimbatore, India
-        </p>
-        <h1
-          id="hero-title"
-          class="hero-title"
-          aria-label="Karthi Raja builds systems that feel effortless"
-        >
-          <span class="line"><em>Karthi</em> Raja</span>
-          <span class="line">Fu l l Stack</span>
-          <span class="line outline">Developer</span>
-        </h1>
-        <p class="hero-role mono">
-          Currently building <span id="typed-role">responsive web products</span
-          ><i></i>
-        </p>
-        <div class="hero-bottom reveal">
-          <p>
-            I build clear, fast digital products - from polished interfaces to
-            the APIs, databases, and tools behind them.
+      <section class="hero wrap">
+        <div class="hero-copy">
+          <p class="status"><i></i> Open to full stack roles</p>
+          <h1>Hi, I’m Karthi Raja</h1>
+          <p class="role">
+            I build <span id="typed-role">responsive web apps</span
+            ><i class="caret" aria-hidden="true"></i>
           </p>
-          <a class="hero-resume" href="Karthi-Raja-Resume.pdf" download
-            >Download résumé <b>↓</b></a
-          >
-          <a class="round-link" href="#work" aria-label="Explore selected work"
-            ><span>Scroll to<br />explore</span><b>↓</b></a
-          >
-        </div>
-        <div class="hero-index mono">01 / 08</div>
-      </section>
-
-      <section id="work" class="work-intro section-shell">
-        <p class="eyebrow reveal"><span>01</span> Selected work</p>
-        <div class="statement reveal">
-          <p>I enjoy the point where</p>
-          <p><em>sharp design</em> meets reliable engineering.</p>
-        </div>
-      </section>
-
-      <section class="project project-rapid" aria-labelledby="rapid-title">
-        <div class="project-image image-rapid">
-          <div class="site-preview rapid-preview">
-            <div class="preview-bar" aria-hidden="true">
-              <span></span><span></span><span></span><b>rapid.sg</b><i>↗</i>
-            </div>
-            <iframe
-              src="https://rapid.sg/"
-              title="Live preview of Rapid Effect"
-              loading="lazy"
-            ></iframe>
-          </div>
-          <a
-            class="preview-open"
-            href="https://rapid.sg/"
-            target="_blank"
-            rel="noopener"
-            >Open live site ↗</a
-          >
-          <span class="image-number">01</span>
-        </div>
-        <div class="project-content section-shell">
-          <div class="project-meta reveal">
-            <span>01 / Client modernization</span
-            ><span>Production maintenance</span>
-          </div>
-          <h2 id="rapid-title" class="project-title reveal">
-            Rapid<br /><em>Effect.</em>
-          </h2>
-          <div class="project-info reveal">
-            <p>
-              A production industrial automation and IT site kept stable,
-              modern, and fast through hands-on frontend and backend
-              maintenance.
-            </p>
-            <div class="tag-list">
-              <span>Next.js</span><span>React</span><span>SSR</span
-              ><span>Google CAPTCHA</span>
-            </div>
-            <div class="project-detail-grid">
-              <div>
-                <span>Scope</span
-                ><strong>Frontend &amp; backend issue resolution</strong>
-              </div>
-              <div>
-                <span>Performance</span
-                ><strong>Lazy loading and SSR optimization</strong>
-              </div>
-              <div>
-                <span>Outcome</span
-                ><strong>More stable production experience</strong>
-              </div>
-            </div>
-            <a
-              class="text-link"
-              href="https://rapid.sg/"
-              target="_blank"
-              rel="noopener"
-              >View live site <b>↗</b></a
+          <p class="lede">
+            Full stack developer from Coimbatore with two years of production
+            experience in Next.js, React, Node.js, PostgreSQL and MongoDB. I
+            like turning old or unfinished sites into fast, search-friendly
+            products.
+          </p>
+          <div class="actions">
+            <a class="btn" href="#projects">View work</a>
+            <a class="btn btn-ghost" href="#contact">Let’s connect</a>
+            <a class="btn btn-ghost" href="Karthi-Raja-Resume.pdf" download
+              >Résumé</a
             >
           </div>
-        </div>
-      </section>
-
-      <section class="project project-yellow" aria-labelledby="yellow-title">
-        <div class="project-image image-yellow">
-          <div class="site-preview">
-            <div class="preview-bar" aria-hidden="true">
-              <span></span><span></span><span></span>
-              <b>yellowcourse.com</b>
-              <i>↗</i>
-            </div>
-            <iframe
-              src="https://www.yellowcourse.com/"
-              title="Live preview of Yellow Course"
-              loading="lazy"
-            ></iframe>
-          </div>
-          <a
-            class="preview-open"
-            href="https://www.yellowcourse.com/"
-            target="_blank"
-            rel="noopener"
-            >Open live site ↗</a
-          >
-          <span class="image-number">02</span>
-        </div>
-        <div class="project-content section-shell">
-          <div class="project-meta reveal">
-            <span>02 / Search platform</span><span>Product engineering</span>
-          </div>
-          <h2 id="yellow-title" class="project-title reveal">
-            Yellow<br /><em>Course.</em>
-          </h2>
-          <div class="project-info reveal">
-            <p>
-              A discovery-first course search engine, with a relational data
-              model that makes categories, instructors, and learning paths feel
-              effortless.
-            </p>
-            <div class="tag-list">
-              <span>PostgreSQL</span><span>Prisma</span><span>Tailwind</span>
-            </div>
-            <div class="project-detail-grid">
-              <div><span>Focus</span><strong>Course discovery</strong></div>
-              <div>
-                <span>Engineering</span><strong>Relational data model</strong>
-              </div>
-              <div>
-                <span>Contribution</span
-                ><strong>Courses, categories &amp; instructors</strong>
-              </div>
-            </div>
-            <a
-              class="text-link"
-              href="https://yellowcourse.com"
-              target="_blank"
-              rel="noopener"
-              >View live site <b>↗</b></a
-            >
-          </div>
-        </div>
-      </section>
-
-      <section class="project project-finance" aria-labelledby="finance-title">
-        <div class="project-content section-shell">
-          <div class="project-meta reveal">
-            <span>04 / Financial toolkit</span><span>Interactive UX</span>
-          </div>
-          <h2 id="finance-title" class="project-title reveal">
-            Finance<br /><em>DIY Tools.</em>
-          </h2>
-          <div class="project-info reveal">
-            <p>
-              A focused collection of calculators for the decisions that shape a
-              financial future - investments, retirement, budgets and more.
-            </p>
-            <div class="tag-list">
-              <span>Next.js</span><span>React</span><span>Postgres</span>
-            </div>
-            <div class="project-detail-grid">
-              <div>
-                <span>Built</span
-                ><strong>SIP, SWP, CAGR &amp; retirement tools</strong>
-              </div>
-              <div>
-                <span>Experience</span
-                ><strong>Real-time financial projections</strong>
-              </div>
-              <div>
-                <span>Integration</span><strong>Custom CMS components</strong>
-              </div>
-            </div>
-            <a
-              class="text-link"
-              href="https://finance.diytools.io"
-              target="_blank"
-              rel="noopener"
-              >View live site <b>↗</b></a
-            >
-          </div>
-        </div>
-        <div class="project-image image-finance">
-          <div class="finance-graphic" aria-hidden="true">
-            <span class="chart-line"></span><span class="chart-dot d1"></span
-            ><span class="chart-dot d2"></span><span class="chart-dot d3"></span
-            ><strong>+18.6%</strong><small>YOUR COMPOUND GROWTH</small>
-          </div>
-          <span class="image-number">04</span>
-        </div>
-      </section>
-
-      <section class="project project-cms" aria-labelledby="cms-title">
-        <div class="project-image image-cms">
-          <div class="cms-window" aria-hidden="true">
-            <div class="window-head">
-              <i></i><i></i><i></i><span>page-builder / home</span>
-            </div>
-            <div class="window-side"></div>
-            <div class="window-canvas">
-              <b>Drag. Drop.<br />Publish.</b><span></span><span></span>
-            </div>
-          </div>
-          <span class="image-number">03</span>
-        </div>
-        <div class="project-content section-shell">
-          <div class="project-meta reveal">
-            <span>03 / Content infrastructure</span
-            ><span>Platform engineering</span>
-          </div>
-          <h2 id="cms-title" class="project-title reveal">
-            No-code<br /><em>CMS.</em>
-          </h2>
-          <div class="project-info reveal">
-            <p>
-              A visual publishing platform that gives non-technical teams
-              freedom to build pages, manage SEO, and move with less dependency.
-            </p>
-            <div class="tag-list">
-              <span>Craft.js</span><span>Node.js</span><span>AWS S3</span
-              ><span>Docker</span>
-            </div>
-            <div class="project-detail-grid">
-              <div>
-                <span>Built</span><strong>Drag-and-drop page builder</strong>
-              </div>
-              <div>
-                <span>Enabled</span><strong>Editor-managed SEO tools</strong>
-              </div>
-              <div>
-                <span>Outcome</span><strong>Less developer dependency</strong>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section
-        class="experience-section section-shell"
-        aria-labelledby="experience-title"
-      >
-        <p class="eyebrow reveal"><span>05</span> Experience snapshot</p>
-        <div class="experience-heading reveal">
-          <h2 id="experience-title">
-            Engineering products<br />that are <em>ready to ship.</em>
-          </h2>
-          <p>
-            Two years of hands-on full-stack work, from new features and
-            resilient APIs to performance-focused production maintenance.
-          </p>
-        </div>
-        <div class="experience-grid">
-          <article class="experience-role reveal">
-            <div class="role-top">
-              <span>Oct 2023 - Jun 2026</span><span>Coimbatore, IN</span>
-            </div>
-            <h3>Software Engineer<br /><em>Aazham Tech Labs</em></h3>
-            <ul>
-              <li>
-                Built responsive applications with Next.js, React, Tailwind,
-                PostgreSQL, and Prisma.
-              </li>
-              <li>
-                Developed REST APIs and full-stack integrations with Node.js,
-                Express, and MongoDB.
-              </li>
-              <li>
-                Created a no-code CMS page builder and improved page efficiency
-                by 1.2x.
-              </li>
-              <li>
-                Implemented practical SEO foundations for CMS-driven
-                experiences.
-              </li>
-            </ul>
-          </article>
-          <div class="career-note reveal">
-            <span class="mono">WORKING STYLE</span>
-            <p>
-              Detail-oriented enough for the polish, practical enough for the
-              delivery.
-            </p>
-            <div>
-              <b>2+</b><span>years building<br />for the web</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="clients-section section-shell">
-        <p class="eyebrow reveal"><span>06</span> Production, maintained</p>
-        <div class="clients-head reveal">
-          <h2>Quietly making<br />the <em>important</em> things work.</h2>
-          <p>
-            From modernization to ongoing maintenance, I’ve helped production
-            sites load faster, stay stable, and meet their audiences where they
-            are.
-          </p>
-        </div>
-        <div class="clients-grid reveal">
-          <a href="https://rapid.sg" target="_blank" rel="noopener"
-            >Rapid Singapore <b>↗</b></a
-          >
-          <a href="https://skysociety.org.sg" target="_blank" rel="noopener"
-            >Sky Society <b>↗</b></a
-          >
-          <a href="https://netamilsangam.org" target="_blank" rel="noopener"
-            >Singapore Tamil Sangam <b>↗</b></a
-          >
-        </div>
-      </section>
-
-      <section
-        class="stack-section section-shell"
-        aria-labelledby="stack-title"
-      >
-        <p class="eyebrow reveal"><span>07</span> Technical range</p>
-        <div class="stack-heading reveal">
-          <h2 id="stack-title">
-            The right tools,<br /><em>used deliberately.</em>
-          </h2>
-          <p>
-            Comfortable working across the stack, with a bias toward
-            maintainable systems, clear interfaces, and meaningful performance
-            improvements.
-          </p>
-        </div>
-        <div class="stack-grid">
-          <article class="stack-card reveal">
-            <span class="card-number">01</span>
-            <h3>Frontend</h3>
-            <p>Interfaces that are responsive, accessible, and easy to use.</p>
-            <ul>
-              <li>React</li>
-              <li>Next.js</li>
-              <li>JavaScript</li>
-              <li>TypeScript</li>
-              <li>Tailwind CSS</li>
-            </ul>
-          </article>
-          <article class="stack-card reveal">
-            <span class="card-number">02</span>
-            <h3>Backend</h3>
-            <p>APIs and services designed to be practical and reliable.</p>
-            <ul>
-              <li>Node.js</li>
-              <li>Express.js</li>
-              <li>REST APIs</li>
-              <li>JWT Authentication</li>
-            </ul>
-          </article>
-          <article class="stack-card reveal">
-            <span class="card-number">03</span>
-            <h3>Data &amp; delivery</h3>
-            <p>Thoughtful models, smooth hand-offs, and modern deployment.</p>
-            <ul>
-              <li>PostgreSQL</li>
-              <li>MongoDB</li>
-              <li>Prisma ORM</li>
-              <li>Git &amp; GitHub</li>
-              <li>Docker / AWS S3</li>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <section id="about" class="about-section">
-        <div
-          class="about-image"
-          role="img"
-          aria-label="Abstract architectural landscape"
-        >
-          <div class="about-image-shade"></div>
-        </div>
-        <div class="about-content section-shell">
-          <p class="eyebrow reveal"><span>08</span> About the practice</p>
-          <h2 class="reveal">
-            Built around curiosity, <em>grounded</em> in craft.
-          </h2>
-          <div class="about-copy reveal">
-            <p>
-              I'm Karthi - a full-stack developer with 2+ years of experience
-              building web products across search, publishing, finance, and
-              client platforms.
-            </p>
-            <p>
-              I care about the whole picture: an interface that earns attention,
-              APIs that make sense, data models that hold up, and details that
-              keep a product pleasant under pressure.
-            </p>
-          </div>
-          <div class="skills-wrap reveal">
-            <span class="mono">TOOLKIT / 2026</span>
-            <div class="skills">
-              <span>React</span><span>Next.js</span><span>Node.js</span
-              ><span>TypeScript</span><span>PostgreSQL</span><span>MongoDB</span
-              ><span>Prisma</span><span>Express</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="contact-section section-shell">
-        <p class="eyebrow reveal">Have a meaningful problem?</p>
-        <div class="contact-main">
-          <h2 class="contact-title reveal">
-            Let's make it<br /><em>move.</em>
-          </h2>
-          <ul class="contact-list reveal">
+          <ul class="socials" aria-label="Profiles">
             <li>
-              <a href="mailto:karthirajakl.98@gmail.com"
-                ><span>Email</span><strong>karthirajakl.98@gmail.com</strong
-                ><b>↗</b></a
-              >
-            </li>
-            <li>
-              <a href="tel:+919952883476"
-                ><span>Call / WhatsApp</span><strong>+91 99528 83476</strong
-                ><b>↗</b></a
+              <a
+                href="https://github.com/Karthi981"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
               >
             </li>
             <li>
@@ -509,8 +84,388 @@
                 href="https://www.linkedin.com/in/karthi-raja-loganathan"
                 target="_blank"
                 rel="noopener"
-                ><span>LinkedIn</span><strong>karthi-raja-loganathan</strong
-                ><b>↗</b></a
+                >LinkedIn</a
+              >
+            </li>
+            <li><a href="mailto:karthirajakl.98@gmail.com">Email</a></li>
+          </ul>
+        </div>
+        <div class="portrait">
+          <div class="portrait-frame">
+            <span aria-hidden="true">KR</span>
+            <img
+              src="profile.png"
+              alt="Portrait of Karthi Raja"
+              onerror="this.remove()"
+            />
+          </div>
+          <p class="badge b1"><strong>2+</strong> years in production</p>
+          <p class="badge b2"><strong>3</strong> live client sites</p>
+        </div>
+      </section>
+
+      <section id="about" class="sec wrap">
+        <h2>About</h2>
+        <div class="sec-body about">
+          <p class="big">
+            I’m a full stack developer with two years of hands-on experience
+            shipping web applications, from CMS tooling to client websites and
+            financial calculators.
+          </p>
+          <p>
+            I work across the stack: responsive interfaces in Next.js and React,
+            REST APIs in Node.js and Express, and relational and document
+            databases with Prisma, PostgreSQL and MongoDB. I like work that ends
+            up in front of real users, and I care about performance and SEO as
+            much as features.
+          </p>
+          <p>
+            I enjoy collaborating with teams, analysing a system before changing
+            it, and delivering software that is clear to use and easy to
+            maintain.
+          </p>
+        </div>
+      </section>
+
+      <section id="skills" class="sec wrap">
+        <h2>Skills</h2>
+        <div class="sec-body">
+          <div class="skills">
+            <div>
+              <h3>Next.js</h3>
+              <p>
+                Server-side rendering, routing and SEO-friendly pages for
+                production sites.
+              </p>
+            </div>
+            <div>
+              <h3>React.js</h3>
+              <p>
+                Reusable components, custom UI and integrations into page
+                builders and CMS platforms.
+              </p>
+            </div>
+            <div>
+              <h3>Node.js and Express</h3>
+              <p>
+                RESTful APIs, database operations and frontend-backend
+                integration.
+              </p>
+            </div>
+            <div>
+              <h3>PostgreSQL and Prisma</h3>
+              <p>
+                Relational schemas with one-to-many and many-to-many models.
+              </p>
+            </div>
+            <div>
+              <h3>MongoDB</h3>
+              <p>Document databases behind Express applications.</p>
+            </div>
+            <div>
+              <h3>JavaScript, TypeScript and Java</h3>
+              <p>Typed frontends and APIs, with Core Java foundations.</p>
+            </div>
+            <div>
+              <h3>Tailwind CSS</h3>
+              <p>Responsive layouts and consistent styling, built quickly.</p>
+            </div>
+            <div>
+              <h3>Auth and delivery</h3>
+              <p>JWT authorization, Git and GitHub, Docker and AWS S3.</p>
+            </div>
+          </div>
+          <p class="also">
+            Also explored: Flutter, Dart, Firebase, Google Maps API and OAuth
+            1.0.
+          </p>
+        </div>
+      </section>
+
+      <section id="experience" class="sec wrap">
+        <h2>Experience</h2>
+        <div class="sec-body timeline">
+          <article class="role-item">
+            <p class="when">Oct 2023 – Jun 2026 · Coimbatore</p>
+            <h3>Software Engineer, Full Stack Developer</h3>
+            <p class="org">Aazham Tech Labs</p>
+            <ul>
+              <li>
+                Developed and optimised scalable, responsive web applications
+                with Next.js, React.js, Tailwind CSS, PostgreSQL and Prisma ORM,
+                improving performance and user experience.
+              </li>
+              <li>
+                Built and maintained full stack applications with Node.js,
+                Express.js and MongoDB, including RESTful APIs, database
+                operations and frontend-backend integration.
+              </li>
+              <li>
+                Created a no-code CMS with a page builder and improved page
+                efficiency by 1.2×.
+              </li>
+              <li>
+                Applied SEO best practices to CMS-driven applications: dynamic
+                meta tags, structured HTML and on-page optimisation for better
+                indexing.
+              </li>
+            </ul>
+          </article>
+          <article class="role-item">
+            <p class="when">Jun 2023 – Sep 2023 · Coimbatore</p>
+            <h3>Intern</h3>
+            <p class="org">GT Softwares</p>
+            <ul>
+              <li>
+                Learned Google APIs, OAuth 1.0, Firebase, REST APIs, Dart and
+                Flutter.
+              </li>
+              <li>
+                Built a GPS app with the Google Maps API that measures walking
+                distance and area covered, and verified results against Google
+                Earth.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="sec wrap">
+        <h2>Projects</h2>
+        <div class="sec-body projects">
+          <article class="project">
+            <div class="frame">
+              <div class="bar">
+                <i></i><i></i><i></i><span>yellowcourse.com</span>
+              </div>
+              <iframe
+                src="https://www.yellowcourse.com/"
+                title="Live preview of Yellow Course"
+                loading="lazy"
+              ></iframe>
+            </div>
+            <div class="project-text">
+              <h3>Yellow Course</h3>
+              <p class="kind">Course search engine</p>
+              <p>
+                Designed relational database schemas with an ORM, using
+                one-to-many and many-to-many relationships to model courses,
+                categories and instructors.
+              </p>
+              <ul class="chips">
+                <li>Prisma ORM</li>
+                <li>Tailwind CSS</li>
+                <li>PostgreSQL</li>
+              </ul>
+              <a
+                class="link"
+                href="https://www.yellowcourse.com/"
+                target="_blank"
+                rel="noopener"
+                >Open yellowcourse.com ↗</a
+              >
+            </div>
+          </article>
+          <article class="project">
+            <div class="frame">
+              <div class="bar"><i></i><i></i><i></i><span>rapid.sg</span></div>
+              <iframe
+                src="https://rapid.sg/"
+                title="Live preview of rapid.sg"
+                loading="lazy"
+              ></iframe>
+            </div>
+            <div class="project-text">
+              <h3>Rapid Singapore</h3>
+              <p class="kind">Client project · Singapore · Siemens partner</p>
+              <p>
+                A Singapore client and Siemens partner. I migrated the site from
+                WordPress to modern React, with improved animations and
+                refreshed styling.
+              </p>
+              <ul class="chips">
+                <li>React</li>
+                <li>Next.js</li>
+                <li>SSR</li>
+                <li>Google CAPTCHA</li>
+              </ul>
+              <a
+                class="link"
+                href="https://rapid.sg"
+                target="_blank"
+                rel="noopener"
+                >Open rapid.sg ↗</a
+              >
+            </div>
+          </article>
+          <article class="project">
+            <a
+              class="frame shot"
+              href="https://skysociety.org.sg/en/"
+              target="_blank"
+              rel="noopener"
+              ><div class="bar">
+                <i></i><i></i><i></i><span>skysociety.org.sg</span>
+              </div>
+              <img
+                src="./sky-society.png"
+                alt="Sky Society website"
+                loading="lazy"
+                width="1200"
+                height="750"
+                onerror="this.remove()"
+            /></a>
+            <div class="project-text">
+              <h3>Sky Society</h3>
+              <p class="kind">Client project · Singapore</p>
+              <p>
+                The original site dated back to 2000 and was built with PHP. I
+                rebuilt it in modern React and Next.js with new styling, faster
+                pages and a maintainable codebase.
+              </p>
+              <ul class="chips">
+                <li>PHP to React</li>
+                <li>Next.js</li>
+                <li>Redesign</li>
+              </ul>
+              <a
+                class="link"
+                href="https://skysociety.org.sg/en/"
+                target="_blank"
+                rel="noopener"
+                >Open skysociety.org.sg ↗</a
+              >
+            </div>
+          </article>
+          <article class="project">
+            <div class="browser">
+              <i></i><i></i><i></i><span>finance.diytools.io</span>
+            </div>
+            <div class="project-text">
+              <h3>Finance DIY Tools</h3>
+              <p class="kind">Interactive financial calculators</p>
+              <p>
+                Built SIP, SWP, CAGR, retirement, budgeting and investment
+                projection calculators for real-time planning. Wrote custom
+                React components and integrated them into a proprietary CMS that
+                had no native page-builder support.
+              </p>
+              <ul class="chips">
+                <li>React</li>
+                <li>Next.js</li>
+                <li>Postgres</li>
+              </ul>
+              <a
+                class="link"
+                href="https://finance.diytools.io"
+                target="_blank"
+                rel="noopener"
+                >Visit finance.diytools.io ↗</a
+              >
+            </div>
+          </article>
+          <article class="project">
+            <div class="browser">
+              <i></i><i></i><i></i><span>netamilsangam.org</span>
+            </div>
+            <div class="project-text">
+              <h3>Singapore Tamil Sangam</h3>
+              <p class="kind">Client project · Singapore</p>
+              <ul class="points">
+                <li>Fixed bugs across the site.</li>
+                <li>Fixed the admin dashboard and analytics.</li>
+                <li>
+                  Fixed PayPal payment issues and added payment integration.
+                </li>
+                <li>Fixed the admin-side flow for event registration.</li>
+              </ul>
+              <ul class="chips">
+                <li>Next.js</li>
+                <li>React</li>
+                <li>PayPal</li>
+                <li>Admin dashboard</li>
+              </ul>
+              <a
+                class="link"
+                href="https://netamilsangam.org"
+                target="_blank"
+                rel="noopener"
+                >Open netamilsangam.org ↗</a
+              >
+            </div>
+          </article>
+          <article class="project">
+            <div class="browser">
+              <i></i><i></i><i></i><span>page-builder / home</span>
+            </div>
+            <div class="project-text">
+              <h3>No-code CMS platform with page builder</h3>
+              <p class="kind">Content platform</p>
+              <p>
+                Contributed to a full-featured CMS with a drag-and-drop page
+                builder on Craft.js, so non-technical users can create and
+                customise pages visually. Added SEO tools for meta tags, keyword
+                optimisation and per-post SEO scoring that editors use without
+                developer help.
+              </p>
+              <ul class="chips">
+                <li>Craft.js</li>
+                <li>React</li>
+                <li>Node.js</li>
+                <li>AWS S3</li>
+                <li>Docker</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="education" class="sec wrap">
+        <h2>Education</h2>
+        <div class="sec-body">
+          <article class="edu">
+            <h3>B.E., Kongu Engineering College</h3>
+            <p class="org">Perundurai</p>
+            <p>First Class Honours, 7.55 GPA</p>
+          </article>
+          <h3 class="sub">Certifications</h3>
+          <ul class="certs">
+            <li>Git and GitHub <span>Coursera</span></li>
+            <li>Basics of React and Next.js</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact" class="sec wrap contact">
+        <h2>Contact</h2>
+        <div class="sec-body">
+          <p class="big">
+            Looking for a full stack developer? Send me a message and I’ll reply
+            soon.
+          </p>
+          <ul class="contact-list">
+            <li>
+              <a href="mailto:karthirajakl.98@gmail.com"
+                ><span>Email</span>karthirajakl.98@gmail.com</a
+              >
+            </li>
+            <li>
+              <a href="tel:+919952883476"><span>Phone</span>+91 99528 83476</a>
+            </li>
+            <li>
+              <a
+                href="https://wa.me/919952883476"
+                target="_blank"
+                rel="noopener"
+                ><span>WhatsApp</span>Message me</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/karthi-raja-loganathan"
+                target="_blank"
+                rel="noopener"
+                ><span>LinkedIn</span>karthi-raja-loganathan</a
               >
             </li>
             <li>
@@ -518,22 +473,19 @@
                 href="https://github.com/Karthi981"
                 target="_blank"
                 rel="noopener"
-                ><span>GitHub</span><strong>Karthi981</strong><b>↗</b></a
+                ><span>GitHub</span>Karthi981</a
               >
             </li>
           </ul>
         </div>
-        <footer class="site-footer">
-          <a class="brand" href="#top" aria-label="Back to top"
-            >K<span>R</span></a
-          >
-          <span>© <span id="year"></span> Karthi Raja · Coimbatore, India</span>
-          <a class="to-top" href="#top">Back to top ↑</a>
-        </footer>
       </section>
     </main>
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+
+    <footer class="site-footer wrap">
+      <span>© <span id="year"></span> Karthi Raja K L · Coimbatore, India</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
     <script src="script.js"></script>
+    <script type="module" src="three-scene.js"></script>
   </body>
 </html>
