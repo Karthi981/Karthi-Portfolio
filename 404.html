@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting...</title>
+  </head>
+  <body>
+    <script>
+      const path = window.location.pathname.replace(/\/+$/, "");
+      if (/\/wow$/i.test(path)) {
+        window.location.replace(path + "/");
+      } else {
+        const base = path.slice(0, path.lastIndexOf("/"));
+        window.location.replace(base + "/" || "/");
+      }
+    </script>
+  </body>
+</html>
